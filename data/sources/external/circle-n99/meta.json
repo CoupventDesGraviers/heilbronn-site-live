@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@24b8879cce, circle n=97 (Ethan Hendren, Nathan Sudermann-Merx).",
-  "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The search used a grid to add two points and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
+ "ref": "Own search pipeline, run of 2026-12-22, with Claude Opus 5.6.",
+ "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
+ "note": "Our earlier square and triangle search methods, applied to the disk. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
 }

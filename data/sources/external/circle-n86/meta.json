@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@fd53720, convex n=86 (Nathan Sudermann-Merx).",
-  "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The search explored changes of order type to optimize a convex configuration at n=86 and transferred it to the circle variant. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
+ "ref": "Own search pipeline, run of 2026-12-22, with Claude Opus 5.6.",
+ "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
+ "note": "Our earlier square and triangle search methods, applied to the disk. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
 }

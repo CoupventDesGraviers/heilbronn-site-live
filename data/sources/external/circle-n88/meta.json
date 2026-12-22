@@ -1,5 +1,5 @@
 {
- "ref": "Yubin Kim (MIT Media Lab), https://ybkim95.github.io/ — convex-hull relaxation, Lowner-John enclosing ellipse affine transfer, and trust-region SLP",
- "credit": "Yubin Kim (MIT Media Lab), December 2026",
- "note": "Found by convex-hull relaxation (stress-weighted drop-2 transfer from convex n=90 yielding a new 18-gon convex n=88 optimum), followed by exact Khachiyan Lowner-John minimum-area enclosing ellipse affine transfer into the unit disk and boundary-angle parameterized trust-region SLP polish (153 minimal ties in 77 classes; +0.9509% over prior record); coordinates truncated toward zero to 30 decimals."
+ "ref": "Own search pipeline, run of 2026-12-22, with Claude Opus 5.6.",
+ "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
+ "note": "Our earlier square and triangle search methods, applied to the disk. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
 }

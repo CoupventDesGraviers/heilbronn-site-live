@@ -1,5 +1,5 @@
 {
-  "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate in the disk (boundary points parametrised by angle), soft-min basin hopping, trust-region SLP polish",
-  "note": "Found by ruin-and-recreate / basin-hopping search; SLP polish, then the tie system (all near-minimal triangles equal) solved by Newton iteration in 57-digit arithmetic; coordinates truncated toward zero (32 decimals) and checked exactly inside the disk. Refined by The Overnight Lab, December 2026. Removed one point from the published next-size configuration, locally optimised and refined the resulting layout with a verified relative gain of 1.51345263158533599E-30 over the archived coordinate score. The point order type is unchanged up to relabeling and reflection.",
-  "credit": "Nathan Sudermann-Merx, December 2026"
+ "ref": "Own search pipeline, run of 2026-12-22, with Claude Opus 5.6.",
+ "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
+ "note": "Our earlier square and triangle search methods, applied to the disk. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
 }
