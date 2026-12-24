@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 23 December 2026: basin hopping at n=73 from an earlier layout of the same run, started from this site's published layouts for neighbouring n; annealed relocate/flip search with trust-region sequential linear programming",
- "credit": "Syed Faizyab Mujtaba, December 2026",
- "note": "Reached by re-optimising an earlier 73-point layout of the same run, which itself started from this site's published layouts. The minimum over all triples was checked in exact rational arithmetic; coordinates truncated toward zero to 32 decimals."
+ "ref": "Own search pipeline, run of 2026-12-24, with Claude Opus 5.6.",
+ "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
+ "note": "Obtained by local search starting from the circle n=73 configuration of Syed Faizyab Mujtaba on this site. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
 }

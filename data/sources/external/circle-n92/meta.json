@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 23 December 2026: primal-dual interior-point local solver with basin hopping over order types, seeded from the coordinates of this site: n-2 to n+2 in the same shape, and the entries of the other shapes at n-1, n and n+1 carried over by affine maps",
- "credit": "BIOSxDELIRIUM lab (with Claude Opus 5.6), December 2026",
- "note": "Interior-point basin hopping over order types, started from this site's entries for neighbouring n and for the other shapes; 161 active triangles. The minimum over all triples was checked in exact rational arithmetic."
+ "ref": "Own search pipeline, run of 2026-12-24, with Claude Opus 5.6.",
+ "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
+ "note": "Obtained by a search under C18 symmetry at a neighbouring size from random starts, then local search without symmetry, with points added or removed. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
 }
