@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 23 December 2026: one point removed from a variant of the published 87-point triangle layout by Nathan Sudermann-Merx (December 2026), then annealed relocate/flip search with trust-region sequential linear programming",
- "credit": "Syed Faizyab Mujtaba, December 2026",
- "note": "Obtained from a variant of the published 87-point layout by Nathan Sudermann-Merx by removing one point and re-optimising. The minimum over all triples was checked in exact rational arithmetic; coordinates truncated toward zero to 32 decimals."
+ "ref": "Own search pipeline, run of 2026-12-24, with Claude Opus 5.6.",
+ "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
+ "note": "Obtained by local search starting from the triangle n=86 configuration of Syed Faizyab Mujtaba on this site. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
 }

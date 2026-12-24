@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 23 December 2026: 7-fold symmetric (D7) disk layout grown from the published 77-point circle layout by Syed Faizyab Mujtaba (December 2026), then re-optimised as a convex layout with sequential linear programming",
- "credit": "Syed Faizyab Mujtaba, December 2026",
- "note": "Started from our own 77-point circle layout, extended by 7 points inside the symmetry group D7, then re-optimised for a free convex hull. The minimum over all triples was checked in exact rational arithmetic; coordinates truncated toward zero to 32 decimals."
+ "ref": "Own search pipeline, run of 2026-12-24, with Claude Opus 5.6.",
+ "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
+ "note": "Obtained by local search starting from the convex n=84 configuration of Syed Faizyab Mujtaba on this site. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
 }

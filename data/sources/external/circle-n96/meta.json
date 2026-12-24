@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 23-24 December 2026: annealed relocate/flip search with trust-region sequential linear programming inside the symmetry group D8, from random symmetric starts",
- "credit": "Syed Faizyab Mujtaba, December 2026",
- "note": "Found by searching layouts with 8-fold dihedral symmetry (D8) from random starts, with a program written with Claude Opus 5.6. The minimum over all triples was checked in exact rational arithmetic; coordinates refined to 30 decimals."
+ "ref": "Own search pipeline, run of 2026-12-24, with Claude Opus 5.6.",
+ "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
+ "note": "Obtained by local search starting from the circle n=95 configuration of Nathan Sudermann-Merx on this site, with 1 point added. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
 }

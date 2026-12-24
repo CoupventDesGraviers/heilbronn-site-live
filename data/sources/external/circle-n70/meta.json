@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 23 December 2026: annealed relocate/flip search with trust-region sequential linear programming inside the symmetry group D7, from random symmetric starts",
- "credit": "Syed Faizyab Mujtaba, December 2026",
- "note": "Found by searching layouts with 7-fold dihedral symmetry (D7: two 7-point orbits on the mirror axes and four 14-point orbits, 10 free parameters) from random starts, with a program written with Claude Opus 5.6. 140 triangles attain the minimum; coordinates were refined to 30 decimals and the minimum over all triples was checked in exact rational arithmetic."
+ "ref": "Own search pipeline, run of 2026-12-24, with Claude Opus 5.6.",
+ "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
+ "note": "Obtained by local search starting from the circle n=69 configuration of BIOSxDELIRIUM lab (with Claude Opus 5.6) on this site, with 1 point added. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
 }
