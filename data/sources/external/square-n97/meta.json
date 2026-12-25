@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 10829339723788519508, trial 69259, grid-insert donor=431ab8a4d5f1 grid=1607 margin=0.02 penalty=12 depth=10 point=97 site=(0.411325451151,0.458618543871) step=4 projection parent=fb41e8ce7eb6 target=54,80,95",
-  "credit": "Henri Roeck, December 2026",
-  "note": "A grid search ranked sites for an additional point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
+ "ref": "Automated search run, 24-25 December 2026: primal-dual interior-point local solver with basin hopping over order types, seeded from the coordinates of this site: n-2 to n+2 in the same shape, and the entries of the other shapes at n-1, n and n+1 carried over by affine maps",
+ "credit": "BIOSxDELIRIUM lab (with Claude Opus 5.6), December 2026",
+ "note": "Interior-point basin hopping over order types, started from this site's entries for neighbouring n and for the other shapes; 180 active triangles, least ratio 0.0006755860145814924. The minimum over all triples was checked in exact rational arithmetic."
 }
