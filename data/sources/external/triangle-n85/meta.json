@@ -1,5 +1,5 @@
 {
  "ref": "Primus from Transformer Lab (https://lab.cloud), search of 2026-12-25.",
  "credit": "Michel de Messieres (Primus from Transformer Lab), December 2026",
- "note": "Found by reading a hidden 3-fold rotation pattern in the triangle n=89 configuration of Nathan Sudermann-Merx on this site: the 4 points off the pattern were removed, the remaining 85 points were made exactly 3-fold symmetric and re-optimised by sequential linear programming. Coordinates rounded to 32 digits; exact value checked in rational arithmetic."
+ "note": "Found by cropping this site's triangle n=86 configuration (Michel de Messieres, December 2026, itself a crop of the n=90 configuration of Nathan Sudermann-Merx): the point nearest one side was removed, the triangle was re-fitted affinely to the remaining 85 points, and the layout was re-optimised by sequential linear programming. Coordinates rounded to 32 digits; exact value checked in rational arithmetic."
 }
