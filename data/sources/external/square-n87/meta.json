@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 17141304503596105378, trial 54001, projection parent=b8d63a1a748e target=11,25,46",
-  "credit": "Henri Roeck, December 2026",
-  "note": "Found by successive linear programming with point-set search moves in the unit square."
+ "ref": "Own search pipeline, run of 2026-12-25, with Claude Opus 5.6.",
+ "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
+ "note": "Obtained by local search starting from the square n=89 configuration of Henri Roeck on this site, with 2 points removed. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
 }
