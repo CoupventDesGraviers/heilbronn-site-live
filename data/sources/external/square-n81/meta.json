@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 13177754837317365047, trial 45777, grid-swap donor=9e59cc61438b grid=1068 margin=0.065 penalty=6 depth=16 point=10 site=(1.01029962547,0.510299625468) step=7 projection parent=111d9823b09b target=5,11,39",
-  "credit": "Henri Roeck, December 2026",
-  "note": "A grid search ranked sites for a replacement point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
+ "ref": "Own search pipeline, run of 2026-12-25, with Claude Opus 5.6.",
+ "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
+ "note": "Obtained by local search starting from the square n=82 configuration of Henri Roeck on this site, with 1 point removed. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
 }

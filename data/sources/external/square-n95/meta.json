@@ -1,5 +1,5 @@
 {
- "ref": "Own search pipeline, run of 2026-12-24, with Claude Opus 5.6.",
+ "ref": "Own search pipeline, run of 2026-12-25, with Claude Opus 5.6.",
  "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
- "note": "Obtained by local search starting from the square n=96 configuration of Henri Roeck on this site, with 1 point removed. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
+ "note": "Obtained by local search starting from the square n=94 configuration of Marc-Emmanuel Coupvent des Graviers on this site (itself derived from the n=95 configuration of Henri Roeck), with 1 point added. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
 }
