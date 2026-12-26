@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 24-25 December 2026: primal-dual interior-point local solver with basin hopping over order types, seeded from the coordinates of this site: n-2 to n+2 in the same shape, and the entries of the other shapes at n-1, n and n+1 carried over by affine maps",
- "credit": "BIOSxDELIRIUM lab (with Claude Opus 5.6), December 2026",
- "note": "Interior-point basin hopping over order types, started from this site's entries for neighbouring n and for the other shapes; 175 active triangles, least ratio 0.0008318691756857689. The minimum over all triples was checked in exact rational arithmetic."
+ "ref": "Local refinement of heilbronn-site 498c58b, circle/n93 by Marc-Emmanuel Coupvent des Graviers.",
+ "credit": "Julian, December 2026",
+ "note": "Found with AI help: started from the circle n=93 configuration by Marc-Emmanuel Coupvent des Graviers, removed point 56 (one-based) and refined the coordinates by sequential linear programming."
 }
