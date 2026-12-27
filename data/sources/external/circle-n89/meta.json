@@ -1,5 +1,5 @@
 {
-  "credit": "Yihao WANG, December 2026",
-  "ref": "Numerical refinement of the circle n=89 configuration credited to BIOSxDELIRIUM lab. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/circle/n89.json",
-  "note": "This is a precision refinement of the cited arrangement, not a new geometry. I solved the tight triangle and disk constraints and searched a 30-decimal coordinate lattice, checking all determinants and disk boundaries exactly."
+ "ref": "Numerical refinement of the circle n=89 layout found by BIOSxDELIRIUM lab (with Claude Opus 5.6). Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/circle/n89.json",
+ "credit": "Nathan Sudermann-Merx, December 2026",
+ "note": "The layout was found by BIOSxDELIRIUM lab (with Claude Opus 5.6). This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero."
 }

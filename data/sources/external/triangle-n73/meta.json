@@ -1,5 +1,5 @@
 {
-  "ref": "Numerical refinement of the triangle n=73 configuration credited to BIOSxDELIRIUM lab. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/triangle/n73.json",
-  "credit": "Yihao WANG, December 2026",
-  "note": "The arrangement is due to BIOSxDELIRIUM lab. Starting from the published points, high-precision Newton iterations on the active triangle and boundary conditions and a mixed-integer rounding search on the 30-decimal grid yielded a relative gain of 4.65e-28 in the exact coordinate score. Credit here is for the numerical refinement only."
+ "ref": "Numerical refinement of the triangle n=73 layout found by BIOSxDELIRIUM lab (with Claude Opus 5.6). Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/triangle/n73.json",
+ "credit": "Nathan Sudermann-Merx, December 2026",
+ "note": "The layout was found by BIOSxDELIRIUM lab (with Claude Opus 5.6). This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero."
 }

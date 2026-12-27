@@ -1,5 +1,5 @@
 {
-  "ref": "Numerical refinement of the triangle n=28 configuration credited to Shengtong Zhang. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/triangle/n28.json",
-  "credit": "Yihao WANG, December 2026",
-  "note": "The arrangement is due to Shengtong Zhang. Starting from the published points, high-precision Newton iterations on the active triangle and boundary conditions and a mixed-integer rounding search on the 30-decimal grid yielded a relative gain of 9.98e-29 in the exact coordinate score. Credit here is for the numerical refinement only."
+ "ref": "Numerical refinement of the triangle n=28 layout found by Fable 5.1 with Shengtong Zhang. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/triangle/n28.json",
+ "credit": "Nathan Sudermann-Merx, December 2026",
+ "note": "The layout was found by Fable 5.1 with Shengtong Zhang. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero."
 }
