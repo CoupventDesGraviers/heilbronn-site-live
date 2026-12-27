@@ -1,5 +1,5 @@
 {
-  "ref": "Convex refinement of the circle n=95 configuration by Julian (https://math.tejstead.com/heilbronn/circle/95/).",
+  "ref": "Refinement of the convex n=96 configuration by Julian (https://math.tejstead.com/heilbronn/convex/96/).",
   "credit": "Yihao WANG, December 2026",
-  "note": "Starting from the published disk coordinates, a sequence of linear programs optimized the minimum triangle area relative to the moving convex hull, followed by high-precision refinement of the tight triangles."
+  "note": "The search removed point 29 (one-based). A sequence of linear programs then optimized the minimum triangle area relative to the changing convex hull, followed by high-precision refinement of the tight triangles."
 }

@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 24-25 December 2026: primal-dual interior-point local solver with basin hopping over order types, seeded from the coordinates of this site: n-2 to n+2 in the same shape, and the entries of the other shapes at n-1, n and n+1 carried over by affine maps",
- "credit": "BIOSxDELIRIUM lab (with Claude Opus 5.6), December 2026",
- "note": "Interior-point basin hopping over order types, started from this site's entries for neighbouring n and for the other shapes; 181 active triangles, least ratio 0.0008230716733700869. The minimum over all triples was checked in exact rational arithmetic."
+  "ref": "Refinement of the circle n=95 configuration by Julian (https://math.tejstead.com/heilbronn/circle/95/).",
+  "credit": "Yihao WANG, December 2026",
+  "note": "After optimizing the disk points relative to their convex hull, the search removed point 30 (one-based). A sequence of linear programs then optimized the minimum triangle area relative to the changing convex hull, followed by high-precision refinement of the tight triangles."
 }

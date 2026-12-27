@@ -1,5 +1,5 @@
 {
- "ref": "Own search pipeline, run of 2026-12-25, with Claude Opus 5.6.",
- "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
- "note": "Obtained by local search starting from the circle n=76 configuration of BIOSxDELIRIUM lab (with Claude Opus 5.6) on this site, with 5 points removed. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
+  "ref": "Refinement of the convex n=72 configuration by Marc-Emmanuel Coupvent des Graviers (https://math.tejstead.com/heilbronn/convex/72/).",
+  "credit": "Yihao WANG, December 2026",
+  "note": "The search removed point 48 (one-based). A sequence of linear programs then optimized the minimum triangle area relative to the changing convex hull, followed by high-precision refinement of the tight triangles."
 }
