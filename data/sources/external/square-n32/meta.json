@@ -1,5 +1,5 @@
 {
  "ref": "Heilbronn toolkit, D4 multistart over a C-kernel orbit-reduced triangle evaluator (decomposition libre^3 + axe_h + diag, dimension 8); refined to 600 digits by Gauss-Newton on the equal-critical-area system",
  "credit": "Marc-Emmanuel Coupvent des Graviers, September 2026",
- "note": "D4 symmetric, eight boundary points (two per side); 64 critical triangles in 8 congruence classes for 56 degrees of freedom, so the configuration is rigid"
+ "note": "D4 symmetric, eight boundary points (two per side); 64 critical triangles in 8 congruence classes for 56 degrees of freedom, so the configuration is rigid. Same configuration, now given with 200 decimals (December 2026)."
 }
