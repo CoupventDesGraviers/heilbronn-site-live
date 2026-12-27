@@ -1,5 +1,5 @@
 {
- "ref": "Numerical refinement of the triangle n=98 layout found by Marc-Emmanuel Coupvent des Graviers. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/triangle/n98.json",
+ "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate (scheme adapted from cnemri/heilbronn-alphaevolve; C1 and symmetric orbits), soft-min basin hopping, vertical seeding, trust-region SLP polish",
  "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "The layout was found by Marc-Emmanuel Coupvent des Graviers. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero."
+ "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero."
 }
