@@ -22,7 +22,7 @@
   ],
   [
    "0.399242522828757539081325382987",
-   "0.029572542381772965533966560648"
+   "0.029572542381772965533966560649"
   ],
   [
    "0.52044711021708682485594048988",
@@ -33,15 +33,15 @@
    "0.624872267041571042198500034893"
   ],
   [
-   "0.02017915051397608958744206531",
+   "0.020179150513976089587442065311",
    "0.979820849486023910412557934689"
   ],
   [
-   "0.515846786029599662865693703301",
+   "0.515846786029599662865693703302",
    "0.077586000097658382327556242"
   ],
   [
-   "0.080009353259841733930228013164",
+   "0.080009353259841733930228013165",
    "0.177521011457958105998481103603"
   ],
   [
@@ -57,7 +57,7 @@
    "0.025286796202449856990828825077"
   ],
   [
-   "0.197580221799025881330509549889",
+   "0.19758022179902588133050954989",
    "0.708505873569942000374158622457"
   ],
   [
@@ -70,7 +70,7 @@
   ],
   [
    "0.082208387312275509897369675339",
-   "0.728073713338561976300111427892"
+   "0.728073713338561976300111427893"
   ],
   [
    "0.709782047771423834142537637929",
@@ -81,13 +81,13 @@
    "0"
   ],
   [
-   "0.02017915051397608958744206531",
-   "0.354446885931297163670467755417"
+   "0.020179150513976089587442065311",
+   "0.354446885931297163670467755418"
   ]
  ],
  "value": {
-  "decimal": "0.0126093915286413226018464017698",
-  "fraction": "1260939152864132260184640176979242720684369695865098486183/100000000000000000000000000000000000000000000000000000000000",
+  "decimal": "0.0126093915286413226018464017700",
+  "fraction": "3152347882160330650461600442491256621073298217549208041537/250000000000000000000000000000000000000000000000000000000000",
   "exact_text": null,
   "exact_sympy": null,
   "minimal_polynomial": null
@@ -95,8 +95,8 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Rob Gardiner",
-   "date": "September 2026"
+   "name": "Yihao WANG",
+   "date": "December 2026"
   },
   "proved": null,
   "trivial": false
@@ -104,8 +104,8 @@
  "proof": null,
  "coordinates_source": {
   "kind": "external",
-  "ref": "Rob Gardiner, Heilbronn triangle configurations, September 2026.",
-  "note": "Search from random starting configurations",
+  "ref": "Numerical refinement of the triangle n=20 configuration credited to Rob Gardiner. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/triangle/n20.json",
+  "note": "The arrangement is due to Rob Gardiner. Starting from the published points, high-precision Newton iterations on the active triangle and boundary conditions and a mixed-integer rounding search on the 30-decimal grid yielded a relative gain of 1.37e-29 in the exact coordinate score. Credit here is for the numerical refinement only.",
   "basis": null
  },
  "coordinates_reconstructed": false,
@@ -122,12 +122,12 @@
  "verify": {
   "n": 20,
   "triples_checked": 1140,
-  "value": "0.0126093915286413226018464017698",
-  "value_fraction": "1260939152864132260184640176979242720684369695865098486183/100000000000000000000000000000000000000000000000000000000000",
+  "value": "0.0126093915286413226018464017700",
+  "value_fraction": "3152347882160330650461600442491256621073298217549208041537/250000000000000000000000000000000000000000000000000000000000",
   "min_triple": [
-   0,
-   6,
-   7
+   2,
+   7,
+   16
   ],
   "num_min_ties": 35,
   "feasible": true,
