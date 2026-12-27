@@ -1,5 +1,5 @@
 {
-  "ref": "Numerical refinement of the convex n=31 configuration credited to Rhys Chappell. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/convex/n31.json",
-  "credit": "Yihao WANG, December 2026",
-  "note": "Numerical refinement of the published arrangement using Newton corrections to the active triangle-area equations, uniform rescaling by 100 before rounding, and mixed-integer optimization of coordinates on a 30-decimal grid. The minimum triangle area divided by the convex hull area was verified in exact arithmetic over all triples."
+ "ref": "Numerical refinement of the convex n=31 layout found by Rhys Chappell. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/convex/n31.json",
+ "credit": "Nathan Sudermann-Merx, December 2026",
+ "note": "The layout was found by Rhys Chappell. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero."
 }
