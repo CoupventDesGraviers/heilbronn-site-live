@@ -1,6 +1,6 @@
 {
  "ref": "heilbronn-site search/attack.py (circle variant)",
- "note": "re-derived by basin hopping with trust-region SLP polish at the published value; the published coordinates were not preserved",
+ "note": "re-derived by basin hopping with trust-region SLP polish at the published value; the published coordinates were not preserved. Coordinates refined to 40 decimals by this site (December 2026): high-precision Newton solve of the tie system, truncated toward zero; same arrangement and tie structure.",
  "date": "2026-12-07",
  "method": "symmetric seeds + basin hopping, 12 workers",
  "basis": "value"
