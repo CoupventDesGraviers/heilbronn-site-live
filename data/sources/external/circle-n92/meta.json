@@ -1,5 +1,5 @@
 {
-  "ref": "Refinement of the circle n=93 configuration by Marc-Emmanuel Coupvent des Graviers (https://math.tejstead.com/heilbronn/circle/93/).",
-  "credit": "Yihao WANG, December 2026",
-  "note": "The search removed point 62 (one-based). Sequential linear programming optimized the minimum triangle area in the unit disk, followed by high-precision refinement of the tight triangle and disk constraints."
+ "ref": "Own search pipeline, run of 2026-12-27, with Claude Opus 5.6.",
+ "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
+ "note": "Obtained by local search starting from the circle n=96 configuration of BIOSxDELIRIUM lab (with Claude Opus 5.6) on this site, with 4 points removed. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
 }
