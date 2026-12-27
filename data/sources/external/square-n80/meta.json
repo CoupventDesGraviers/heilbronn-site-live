@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 11896426294269304122, trial 289055, grid-insert donor=d59f721b6acf point=80 site=(0.0533333333333,0.0190476190476) step=10 projection parent=12f2713db2e9 target=17,29,78",
-  "credit": "Henri Roeck, December 2026",
-  "note": "A grid search ranked sites for an additional point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
+  "ref": "Numerical refinement of the square n=80 configuration credited to Henri Roeck. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/square/n80.json",
+  "credit": "Yihao WANG, December 2026",
+  "note": "High-precision Newton corrections to the active triangle and square-boundary equations refined the existing configuration, with all triangle areas verified exactly after truncation to 30 decimal places."
 }

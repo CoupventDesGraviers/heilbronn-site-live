@@ -1,5 +1,5 @@
 {
- "ref": "Own search pipeline, run of 2026-12-25, with Claude Opus 5.6.",
- "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
- "note": "Obtained by local search starting from the square n=94 configuration of Marc-Emmanuel Coupvent des Graviers on this site (itself derived from the n=95 configuration of Henri Roeck), with 1 point added. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
+  "ref": "Numerical refinement of the square n=95 configuration credited to Marc-Emmanuel Coupvent des Graviers. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/square/n95.json",
+  "credit": "Yihao WANG, December 2026",
+  "note": "Using the published arrangement as a starting point, a mixed-integer program adjusted individual coordinates on the 30-decimal grid to maximize the smallest triangle area, followed by exact verification of every triple."
 }

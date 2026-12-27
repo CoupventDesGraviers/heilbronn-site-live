@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, October 2026: C basin hopping with soft-min L-BFGS, symmetric orbit parametrisation, ruin-and-recreate moves, vertical seeding from n-1/n+1 records, HiGHS trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, October 2026",
- "note": "Found by vertical seeding / basin hopping; coordinates are the SLP-polished double-precision optimum, truncated toward zero. Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 4.238e-25); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve."
+  "ref": "Numerical refinement of the triangle n=26 configuration credited to Nathan Sudermann-Merx. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/triangle/n26.json",
+  "credit": "Yihao WANG, December 2026",
+  "note": "The arrangement is due to Nathan Sudermann-Merx. Starting from the published points, high-precision Newton iterations on the active triangle and boundary conditions and a mixed-integer rounding search on the 30-decimal grid yielded a relative gain of 2.66e-14 in the exact coordinate score. Credit here is for the numerical refinement only."
 }

@@ -1,5 +1,5 @@
 {
- "ref": "Fable51 search campaign, September 2026: symmetry-reduced basin hopping (orbit parametrization, greedy ruin-and-recreate, soft-min warm-up, trust-region SLP) and insertion ladders from neighbouring records; tie system refined to 80 digits by damped Gauss-Newton; verified in exact rational arithmetic",
- "credit": "Fable 5.1 with Shengtong Zhang, September 2026",
- "note": "fully (D3) symmetric; 54 tied minimal triangles"
+  "ref": "Numerical refinement of the triangle n=28 configuration credited to Shengtong Zhang. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/triangle/n28.json",
+  "credit": "Yihao WANG, December 2026",
+  "note": "The arrangement is due to Shengtong Zhang. Starting from the published points, high-precision Newton iterations on the active triangle and boundary conditions and a mixed-integer rounding search on the 30-decimal grid yielded a relative gain of 9.98e-29 in the exact coordinate score. Credit here is for the numerical refinement only."
 }

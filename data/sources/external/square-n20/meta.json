@@ -1,5 +1,5 @@
 {
- "ref": "Fable51 search campaign, September 2026: symmetry-reduced basin hopping (orbit parametrization, ruin-and-recreate, soft-min L-BFGS warm-up, trust-region SLP polish); tie system refined to 80 digits by damped Gauss-Newton; verified in exact rational arithmetic",
- "credit": "Fable 5.1 with Shengtong Zhang, September 2026",
- "note": "D2 symmetric (both axis-parallel mirrors, one point pair on each axis), 42 tied minimal triangles; found by D2-restricted basin hopping"
+  "ref": "Numerical refinement of the square n=20 configuration credited to Shengtong Zhang. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/square/n20.json",
+  "credit": "Yihao WANG, December 2026",
+  "note": "Using the published arrangement as a starting point, a mixed-integer program adjusted individual coordinates on the 30-decimal grid to maximize the smallest triangle area, followed by exact verification of every triple."
 }

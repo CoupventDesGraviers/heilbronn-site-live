@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 18394247839227090856, trial 749187, grid-swap donor=14a3b2edbd13 grid=1506 margin=0.06 penalty=7 depth=10 point=57 site=(0.0325365205843,0.0889774236388) step=1 projection parent=bc0a395fb3db target=19,32,78 refined",
-  "credit": "Henri Roeck, December 2026",
-  "note": "A grid search ranked sites for a replacement point by the area deficits of incident triangles. The search then refined the layout using successive linear programming."
+  "ref": "Numerical refinement of the square n=83 configuration credited to Henri Roeck. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/square/n83.json",
+  "credit": "Yihao WANG, December 2026",
+  "note": "High-precision Newton corrections to the active triangle and square-boundary equations refined the existing configuration, with all triangle areas verified exactly after truncation to 30 decimal places."
 }

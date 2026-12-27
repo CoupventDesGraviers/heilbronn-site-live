@@ -1,5 +1,5 @@
 {
- "ref": "Refinement by Michel de Messieres (Primus from Transformer Lab, https://lab.cloud), 26 December 2026, of the configuration by Marc-Emmanuel Coupvent des Graviers, December 2026, on this site.",
- "credit": "Michel de Messieres (Primus from Transformer Lab), December 2026",
- "note": "Same configuration as the previous entry by Marc-Emmanuel Coupvent des Graviers, who found the layout. Two points were moved together along a second-order ascent direction of the tied triangles; the value rises by 2.7e-10 relative. Coordinates are written exactly (finite decimals); exact value checked in rational arithmetic."
+  "ref": "Numerical refinement of the triangle n=82 configuration credited to Michel de Messieres (Primus from Transformer Lab). Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/triangle/n82.json",
+  "credit": "Yihao WANG, December 2026",
+  "note": "The arrangement is due to Michel de Messieres (Primus from Transformer Lab) (after Marc-Emmanuel Coupvent des Graviers). Starting from the published points, high-precision Newton iterations on the active triangle and boundary conditions and a mixed-integer rounding search on the 30-decimal grid yielded a relative gain of 2.04e-08 in the exact coordinate score. Credit here is for the numerical refinement only."
 }

@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@065007de1e, triangle n=42 (Shuaizhi Cheng).",
-  "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The search selected an intermediate arrangement with 43 points, selected points for removal based on area deficits, rebuilt the configuration to reach 44 points by screening sample sites and optimizing after each insertion (inspired by Sudermann-Merx and Stead, arXiv 2611.38364, Section 5.1) and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
+  "ref": "Numerical refinement of the triangle n=44 configuration credited to Shuaizhi Cheng. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/triangle/n44.json",
+  "credit": "Yihao WANG, December 2026",
+  "note": "The arrangement is due to Shuaizhi Cheng. Starting from the published points, high-precision Newton iterations on the active triangle and boundary conditions and a mixed-integer rounding search on the 30-decimal grid yielded a relative gain of 2.32e-28 in the exact coordinate score. Credit here is for the numerical refinement only."
 }
