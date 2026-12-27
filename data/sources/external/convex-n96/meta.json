@@ -1,5 +1,5 @@
 {
- "ref": "Local refinement of heilbronn-site 498c58b, circle/n96 by Marc-Emmanuel Coupvent des Graviers.",
- "credit": "Julian, December 2026",
- "note": "Found with AI help: started from the circle n=96 configuration by Marc-Emmanuel Coupvent des Graviers and refined the coordinates by sequential linear programming."
+  "ref": "Numerical refinement of the convex n=96 configuration credited to Julian. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/convex/n96.json",
+  "credit": "Yihao WANG, December 2026",
+  "note": "Numerical refinement of the published arrangement using Newton corrections to the active triangle-area equations, and mixed-integer optimization of coordinates on a 30-decimal grid. The minimum triangle area divided by the convex hull area was verified in exact arithmetic over all triples."
 }

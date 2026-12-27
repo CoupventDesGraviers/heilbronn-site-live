@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 23 December 2026: one point added to the published 24-point convex layout by Nathan Sudermann-Merx (August 2026), then annealed relocate/flip search with trust-region sequential linear programming with the hull free to move",
- "credit": "Syed Faizyab Mujtaba, December 2026",
- "note": "Obtained from the published 24-point layout by Nathan Sudermann-Merx by adding one point and re-optimising, including the shape of the hull. The minimum over all triples was checked in exact rational arithmetic; coordinates truncated toward zero to 32 decimals."
+  "ref": "Numerical refinement of the convex n=25 configuration credited to Syed Faizyab Mujtaba. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/convex/n25.json",
+  "credit": "Yihao WANG, December 2026",
+  "note": "Numerical refinement of the published arrangement using Newton corrections to the active triangle-area equations, uniform rescaling by 32 before rounding, and mixed-integer optimization of coordinates on a 30-decimal grid. The minimum triangle area divided by the convex hull area was verified in exact arithmetic over all triples."
 }

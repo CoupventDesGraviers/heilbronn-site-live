@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 22 December 2026: primal-dual interior-point local solver with basin hopping over order types, seeded from the coordinates of this site for n-1, n and n+1",
- "credit": "BIOSxDELIRIUM lab (with Claude Opus 5.6), December 2026",
- "note": "Interior-point basin hopping over order types, started from this site's neighbouring entries; 84 active triangles. The minimum over all triples was checked in exact rational arithmetic."
+  "ref": "Numerical refinement of the convex n=45 configuration credited to BIOSxDELIRIUM lab. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/convex/n45.json",
+  "credit": "Yihao WANG, December 2026",
+  "note": "Numerical refinement of the published arrangement using Newton corrections to the active triangle-area equations, and mixed-integer optimization of coordinates on a 30-decimal grid. The minimum triangle area divided by the convex hull area was verified in exact arithmetic over all triples."
 }

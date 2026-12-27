@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 23 December 2026: our own 77-point circle layout (symmetry group D7) with one point removed, re-optimised with sequential linear programming for the free convex hull",
- "credit": "Syed Faizyab Mujtaba, December 2026",
- "note": "Obtained from our own 77-point circle layout (symmetry group D7) with one point removed by re-optimising the points for the free convex hull, with a program written with Claude Opus 5.6. The minimum over all triples and the hull area were checked in exact rational arithmetic; coordinates refined to 30 decimals."
+  "ref": "Numerical refinement of the convex n=76 configuration credited to Syed Faizyab Mujtaba. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/convex/n76.json",
+  "credit": "Yihao WANG, December 2026",
+  "note": "Numerical refinement of the published arrangement using Newton corrections to the active triangle-area equations, and mixed-integer optimization of coordinates on a 30-decimal grid. The minimum triangle area divided by the convex hull area was verified in exact arithmetic over all triples."
 }

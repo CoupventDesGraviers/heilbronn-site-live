@@ -1,5 +1,5 @@
 {
- "ref": "Ethan Hendren, numerical search, December 2026",
- "credit": "Ethan Hendren, December 2026",
- "note": "Found by numerical search; coordinates are the polished double-precision optimum, scaled into the unit disk, truncated toward zero (20 decimals) and checked exactly inside the disk. Refined by Junsik Back, December 2026: one-point relocation search (multi-face random probing) followed by circle trust-region SLP polish; relative gain 3.262e-14; coordinates truncated toward zero to 30 decimals."
+  "credit": "Yihao WANG, December 2026",
+  "ref": "Numerical refinement of the circle n=17 configuration credited to Ethan Hendren. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/circle/n17.json",
+  "note": "This is a precision refinement of the cited arrangement, not a new geometry. I solved the tight triangle and disk constraints and searched a 30-decimal coordinate lattice, checking all determinants and disk boundaries exactly."
 }

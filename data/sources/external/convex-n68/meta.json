@@ -1,5 +1,5 @@
 {
- "ref": "Own search pipeline, run of 2026-12-25, with Claude Opus 5.6.",
- "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
- "note": "Obtained by local search starting from the circle n=70 configuration of Marc-Emmanuel Coupvent des Graviers on this site (itself derived from the n=69 configuration of BIOSxDELIRIUM lab (with Claude Opus 5.6)), with 2 points removed. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
+  "ref": "Numerical refinement of the convex n=68 configuration credited to Marc-Emmanuel Coupvent des Graviers. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/convex/n68.json",
+  "credit": "Yihao WANG, December 2026",
+  "note": "Numerical refinement of the published arrangement using Newton corrections to the active triangle-area equations, and mixed-integer optimization of coordinates on a 30-decimal grid. The minimum triangle area divided by the convex hull area was verified in exact arithmetic over all triples."
 }

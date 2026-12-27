@@ -1,5 +1,5 @@
 {
- "ref": "Own search pipeline, run of 2026-12-22, with Claude Opus 5.6.",
- "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
- "note": "Obtained by local search starting from the circle n=83 configuration of Nathan Sudermann-Merx on this site, with one point removed. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
+  "credit": "Yihao WANG, December 2026",
+  "ref": "Numerical refinement of the circle n=82 configuration credited to Marc-Emmanuel Coupvent des Graviers. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/circle/n82.json",
+  "note": "This is a precision refinement of the cited arrangement, not a new geometry. I solved the tight triangle and disk constraints and searched a 30-decimal coordinate lattice, checking all determinants and disk boundaries exactly."
 }

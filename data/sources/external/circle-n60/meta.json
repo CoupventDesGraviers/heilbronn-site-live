@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 24-25 December 2026: primal-dual interior-point local solver with basin hopping over order types, seeded from the coordinates of this site: n-2 to n+2 in the same shape, and the entries of the other shapes at n-1, n and n+1 carried over by affine maps",
- "credit": "BIOSxDELIRIUM lab (with Claude Opus 5.6), December 2026",
- "note": "Interior-point basin hopping over order types, started from this site's entries for neighbouring n and for the other shapes; 120 active triangles, least ratio 0.001859536928026121. The minimum over all triples was checked in exact rational arithmetic."
+  "credit": "Yihao WANG, December 2026",
+  "ref": "Numerical refinement of the circle n=60 configuration credited to BIOSxDELIRIUM lab. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/circle/n60.json",
+  "note": "This is a precision refinement of the cited arrangement, not a new geometry. I solved the tight triangle and disk constraints and searched a 30-decimal coordinate lattice, checking all determinants and disk boundaries exactly."
 }
