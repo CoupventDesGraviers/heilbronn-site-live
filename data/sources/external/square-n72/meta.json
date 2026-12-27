@@ -1,5 +1,5 @@
 {
-  "ref": "Numerical refinement of the square n=72 configuration credited to Henri Roeck. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/square/n72.json",
-  "credit": "Yihao WANG, December 2026",
-  "note": "High-precision Newton corrections to the active triangle and square-boundary equations refined the existing configuration, with all triangle areas verified exactly after truncation to 30 decimal places."
+ "ref": "Numerical refinement of the square n=72 layout found by Henri Roeck. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/square/n72.json",
+ "credit": "Nathan Sudermann-Merx, December 2026",
+ "note": "The layout was found by Henri Roeck. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero."
 }

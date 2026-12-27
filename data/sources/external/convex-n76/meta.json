@@ -1,5 +1,5 @@
 {
-  "ref": "Numerical refinement of the convex n=76 configuration credited to Syed Faizyab Mujtaba. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/convex/n76.json",
-  "credit": "Yihao WANG, December 2026",
-  "note": "Numerical refinement of the published arrangement using Newton corrections to the active triangle-area equations, and mixed-integer optimization of coordinates on a 30-decimal grid. The minimum triangle area divided by the convex hull area was verified in exact arithmetic over all triples."
+ "ref": "Numerical refinement of the convex n=76 layout found by Syed Faizyab Mujtaba. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/convex/n76.json",
+ "credit": "Nathan Sudermann-Merx, December 2026",
+ "note": "The layout was found by Syed Faizyab Mujtaba. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero."
 }
