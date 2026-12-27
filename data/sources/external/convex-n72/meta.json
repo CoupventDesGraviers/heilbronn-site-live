@@ -1,5 +1,5 @@
 {
-  "ref": "Numerical refinement of the convex n=72 configuration credited to Marc-Emmanuel Coupvent des Graviers. Original data and full attribution: https://github.com/tejstead/heilbronn-site/blob/df7f3ae41aaa1fa65ab47865670b52bb1170b965/data/canonical/convex/n72.json",
-  "credit": "Yihao WANG, December 2026",
-  "note": "Numerical refinement of the published arrangement using Newton corrections to the active triangle-area equations, and mixed-integer optimization of coordinates on a 30-decimal grid. The minimum triangle area divided by the convex hull area was verified in exact arithmetic over all triples."
+ "ref": "Own search pipeline, run of 2026-12-27, with Claude Opus 5.6.",
+ "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
+ "note": "Obtained by local search starting from the circle n=75 configuration of Nathan Sudermann-Merx on this site, with 3 points removed. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
 }

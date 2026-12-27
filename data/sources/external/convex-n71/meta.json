@@ -1,5 +1,5 @@
 {
-  "ref": "Refinement of the convex n=72 configuration by Marc-Emmanuel Coupvent des Graviers (https://math.tejstead.com/heilbronn/convex/72/).",
-  "credit": "Yihao WANG, December 2026",
-  "note": "The search removed point 48 (one-based). A sequence of linear programs then optimized the minimum triangle area relative to the changing convex hull, followed by high-precision refinement of the tight triangles."
+ "ref": "Own search pipeline, run of 2026-12-27, with Claude Opus 5.6.",
+ "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
+ "note": "Obtained by local search starting from the convex n=77 configuration of Syed Faizyab Mujtaba on this site, with 6 points removed. Coordinates refined to 30 digits; exact value checked in rational arithmetic."
 }
