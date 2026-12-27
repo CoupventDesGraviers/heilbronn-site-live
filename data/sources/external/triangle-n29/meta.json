@@ -1,5 +1,5 @@
 {
  "ref": "One-point deletion from the n=30 record, refined to 120 digits by Gauss-Newton",
  "credit": "Marc-Emmanuel Coupvent des Graviers, September 2026",
- "note": "No symmetry; obtained by deleting one point of the n=30 record (Fable 5.1 with Shengtong Zhang): two points on each side, 53 minimal triangles, rigid (rank 53/53). Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 1.381e-28); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve."
+ "note": "No symmetry; obtained by deleting one point of the n=30 record (Fable 5.1 with Shengtong Zhang): two points on each side, 53 minimal triangles, rigid (rank 53/53). Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 1.381e-28); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve. Same configuration, now given with 200 decimals (December 2026)."
 }
