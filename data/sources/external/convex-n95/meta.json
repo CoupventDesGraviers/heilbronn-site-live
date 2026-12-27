@@ -1,5 +1,5 @@
 {
- "ref": "Local refinement of heilbronn-site 498c58b, circle/n96 by Marc-Emmanuel Coupvent des Graviers.",
- "credit": "Julian, December 2026",
- "note": "Found with AI help: started from the circle n=96 configuration by Marc-Emmanuel Coupvent des Graviers, removed point 31 (one-based) and refined the coordinates by sequential linear programming."
+  "ref": "Convex refinement of the circle n=95 configuration by Julian (https://math.tejstead.com/heilbronn/circle/95/).",
+  "credit": "Yihao WANG, December 2026",
+  "note": "Starting from the published disk coordinates, a sequence of linear programs optimized the minimum triangle area relative to the moving convex hull, followed by high-precision refinement of the tight triangles."
 }
