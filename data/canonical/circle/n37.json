@@ -164,7 +164,7 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Nathan Sudermann-Merx",
+   "name": "Michel de Messieres (Primus from Transformer Lab)",
    "date": "December 2026"
   },
   "proved": null,
@@ -173,8 +173,8 @@
  "proof": null,
  "coordinates_source": {
   "kind": "external",
-  "ref": "Refinement by Nathan Sudermann-Merx, December 2026, of the configuration by Michel de Messieres (Primus automated search, Transformer Lab, https://lab.cloud, 23 December 2026)",
-  "note": "Same configuration as the previous entry by Michel de Messieres, who found the layout. Its 65 minimal triangles, equal only to about 1e-8 before, were solved as exact ties by Newton iteration in mpmath and the coordinates written with 200 decimals; the value rises by less than 1e-8 relative.",
+  "ref": "Primus automated search (Transformer Lab, https://lab.cloud), 23 December 2026: one point inserted into a 9-fold symmetric 36-point disk layout (itself not a record), then trust-region sequential linear programming",
+  "note": "The 36-point parent came from a search over dihedrally symmetric layouts that keeps several local optima per type; one point was added at one of the eight best insertion sites and the whole layout re-optimised without symmetry. The minimum over all 7,770 triples was checked in exact rational arithmetic by two separately written programs. Coordinates refined by Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero.",
   "basis": null
  },
  "coordinates_reconstructed": false,

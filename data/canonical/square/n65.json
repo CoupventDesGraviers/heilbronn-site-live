@@ -275,7 +275,7 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Nathan Sudermann-Merx",
+   "name": "Henri Roeck",
    "date": "December 2026"
   },
   "proved": null,
@@ -284,8 +284,8 @@
  "proof": null,
  "coordinates_source": {
   "kind": "external",
-  "ref": "Numerical refinement of the square n=65 layout found by Henri Roeck. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/square/n65.json",
-  "note": "The layout was found by Henri Roeck. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero.",
+  "ref": "Ryzen numerical search, seed 14953432166343647860, trial 81557, projection parent=d932e248f5f2 target=19,26,34",
+  "note": "Found by successive linear programming with point-set search moves in the unit square. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero.",
   "basis": null
  },
  "coordinates_reconstructed": false,

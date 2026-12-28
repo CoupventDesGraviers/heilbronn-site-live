@@ -167,7 +167,7 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Nathan Sudermann-Merx",
+   "name": "Shuaizhi Cheng",
    "date": "December 2026"
   },
   "proved": null,
@@ -176,8 +176,8 @@
  "proof": null,
  "coordinates_source": {
   "kind": "external",
-  "ref": "Numerical refinement of the convex n=38 layout found by Shuaizhi Cheng. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/convex/n38.json",
-  "note": "The layout was found by Shuaizhi Cheng. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero.",
+  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@fd53720, convex n=37 (Nathan Sudermann-Merx, Junsik Back).",
+  "note": "The search obtained an intermediate convex configuration at n=37 by partial rebuilding (inspired by Sudermann-Merx and Stead, arXiv 2611.38364, Section 5.1) and changes of order type and added 1 point using a grid. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero.",
   "basis": null
  },
  "coordinates_reconstructed": false,

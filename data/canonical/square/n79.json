@@ -331,7 +331,7 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Nathan Sudermann-Merx",
+   "name": "Henri Roeck",
    "date": "December 2026"
   },
   "proved": null,
@@ -340,8 +340,8 @@
  "proof": null,
  "coordinates_source": {
   "kind": "external",
-  "ref": "Numerical refinement of the square n=79 layout found by Henri Roeck. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/square/n79.json",
-  "note": "The layout was found by Henri Roeck. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero.",
+  "ref": "Ryzen numerical search, seed 4137530939650548335, trial 48685, grid-insert donor=6d7a846e4aac point=79 site=(0.97619047619,0.00571428571429) step=4 projection parent=3e46ff9142e3 target=2,17,43",
+  "note": "A grid search ranked sites for an additional point by the area deficits of incident triangles. The search then refined the layout using successive linear programming. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero.",
   "basis": null
  },
  "coordinates_reconstructed": false,

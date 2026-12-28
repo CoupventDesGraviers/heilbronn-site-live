@@ -359,7 +359,7 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Nathan Sudermann-Merx",
+   "name": "Michel de Messieres (Primus from Transformer Lab)",
    "date": "December 2026"
   },
   "proved": null,
@@ -368,8 +368,8 @@
  "proof": null,
  "coordinates_source": {
   "kind": "external",
-  "ref": "Numerical refinement of the triangle n=86 layout found by Michel de Messieres (Primus from Transformer Lab). Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/triangle/n86.json",
-  "note": "The layout was found by Michel de Messieres (Primus from Transformer Lab). This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero.",
+  "ref": "Primus from Transformer Lab (https://lab.cloud), search of 2026-12-25.",
+  "note": "Found by cropping the triangle n=90 configuration of Nathan Sudermann-Merx on this site: the 4 points nearest one side were removed, the triangle was re-fitted affinely to the remaining 86 points, and the layout was re-optimised by sequential linear programming. Coordinates rounded to 32 digits; exact value checked in rational arithmetic. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero.",
   "basis": null
  },
  "coordinates_reconstructed": false,

@@ -267,7 +267,7 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Nathan Sudermann-Merx",
+   "name": "Marc-Emmanuel Coupvent des Graviers",
    "date": "December 2026"
   },
   "proved": null,
@@ -276,8 +276,8 @@
  "proof": null,
  "coordinates_source": {
   "kind": "external",
-  "ref": "Numerical refinement of the convex n=63 layout found by Marc-Emmanuel Coupvent des Graviers. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/convex/n63.json",
-  "note": "The layout was found by Marc-Emmanuel Coupvent des Graviers. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero.",
+  "ref": "Own search pipeline, run of 2026-12-24, with Claude Opus 5.6.",
+  "note": "Obtained by a search under C9 symmetry in the disk from random starts, then refinement without symmetry. Coordinates refined to 30 digits; exact value checked in rational arithmetic. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero.",
   "basis": null
  },
  "coordinates_reconstructed": false,

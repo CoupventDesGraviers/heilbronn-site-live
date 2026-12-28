@@ -283,7 +283,7 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Nathan Sudermann-Merx",
+   "name": "Julian",
    "date": "December 2026"
   },
   "proved": null,
@@ -292,8 +292,8 @@
  "proof": null,
  "coordinates_source": {
   "kind": "external",
-  "ref": "Numerical refinement of the convex n=67 layout found by Julian. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/convex/n67.json",
-  "note": "The layout was found by Julian. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero.",
+  "ref": "Local refinement of heilbronn-site 498c58b, circle/n67 by Marc-Emmanuel Coupvent des Graviers.",
+  "note": "Found with AI help: started from the circle n=67 configuration by Marc-Emmanuel Coupvent des Graviers and refined the coordinates by sequential linear programming. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero.",
   "basis": null
  },
  "coordinates_reconstructed": false,

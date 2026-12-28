@@ -139,8 +139,8 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Nathan Sudermann-Merx",
-   "date": "December 2026"
+   "name": "Rhys Chappell",
+   "date": "October 2026"
   },
   "proved": null,
   "trivial": false
@@ -148,8 +148,8 @@
  "proof": null,
  "coordinates_source": {
   "kind": "external",
-  "ref": "Numerical refinement of the convex n=31 layout found by Rhys Chappell. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/convex/n31.json",
-  "note": "The layout was found by Rhys Chappell. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero.",
+  "ref": "autoheilbronn v7 campaign; two independent exact rational verifiers",
+  "note": "Basin exploration followed by full-configuration optimization and exact rational verification. Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 4.749e-15); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero.",
   "basis": null
  },
  "coordinates_reconstructed": false,

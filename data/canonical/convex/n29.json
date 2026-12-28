@@ -131,8 +131,8 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Nathan Sudermann-Merx",
-   "date": "December 2026"
+   "name": "Fable 5.1 with Shengtong Zhang",
+   "date": "September 2026"
   },
   "proved": null,
   "trivial": false
@@ -140,8 +140,8 @@
  "proof": null,
  "coordinates_source": {
   "kind": "external",
-  "ref": "Numerical refinement of the convex n=29 layout found by Fable 5.1 with Shengtong Zhang. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/convex/n29.json",
-  "note": "The layout was found by Fable 5.1 with Shengtong Zhang. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero.",
+  "ref": "Fable51 search campaign, September 2026: symmetry-reduced basin hopping (orbit parametrization, greedy ruin-and-recreate, soft-min warm-up, trust-region SLP) and insertion ladders from neighbouring records; tie system refined to 80 digits by damped Gauss-Newton; verified in exact rational arithmetic",
+  "note": "not symmetric; 52 tied minimal triangles. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero.",
   "basis": null
  },
  "coordinates_reconstructed": false,

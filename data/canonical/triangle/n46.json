@@ -199,7 +199,7 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Nathan Sudermann-Merx",
+   "name": "Shuaizhi Cheng",
    "date": "December 2026"
   },
   "proved": null,
@@ -208,8 +208,8 @@
  "proof": null,
  "coordinates_source": {
   "kind": "external",
-  "ref": "Numerical refinement of the triangle n=46 layout found by Shuaizhi Cheng. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/triangle/n46.json",
-  "note": "The layout was found by Shuaizhi Cheng. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero.",
+  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@03545ab84b, triangle n=45 (Nathan Sudermann-Merx).",
+  "note": "The search selected points for removal based on area deficits, rebuilt the configuration to reach 46 points by screening sample sites and optimizing after each insertion (inspired by Sudermann-Merx and Stead, arXiv 2611.38364, Section 5.1) and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero.",
   "basis": null
  },
  "coordinates_reconstructed": false,

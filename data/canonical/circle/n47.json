@@ -204,7 +204,7 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Nathan Sudermann-Merx",
+   "name": "Syed Faizyab Mujtaba",
    "date": "December 2026"
   },
   "proved": null,
@@ -213,8 +213,8 @@
  "proof": null,
  "coordinates_source": {
   "kind": "external",
-  "ref": "Numerical refinement of the circle n=47 layout found by Syed Faizyab Mujtaba. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/circle/n47.json",
-  "note": "The layout was found by Syed Faizyab Mujtaba. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero.",
+  "ref": "Automated search run, 23 December 2026: one point removed from our D4-symmetric 48-point layout, then an annealed relocate/flip search with trust-region sequential linear programming without symmetry",
+  "note": "Obtained from our own 48-point layout with 4-fold dihedral symmetry by removing one point and re-optimising without symmetry, with a program written with Claude Opus 5.6. 85 triangles attain the minimum. The minimum over all triples was checked in exact rational arithmetic; coordinates refined to 30 decimals. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero.",
   "basis": null
  },
  "coordinates_reconstructed": false,

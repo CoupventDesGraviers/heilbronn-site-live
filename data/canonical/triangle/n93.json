@@ -387,7 +387,7 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Nathan Sudermann-Merx",
+   "name": "Marc-Emmanuel Coupvent des Graviers",
    "date": "December 2026"
   },
   "proved": null,
@@ -396,8 +396,8 @@
  "proof": null,
  "coordinates_source": {
   "kind": "external",
-  "ref": "Numerical refinement of the triangle n=93 layout found by Marc-Emmanuel Coupvent des Graviers. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/triangle/n93.json",
-  "note": "The layout was found by Marc-Emmanuel Coupvent des Graviers. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero.",
+  "ref": "Own search pipeline, run of 2026-12-25, with Claude Opus 5.6.",
+  "note": "Obtained by local search starting from the triangle n=95 configuration of BIOSxDELIRIUM lab (with Claude Opus 5.6) on this site, with 2 points removed. Coordinates refined to 30 digits; exact value checked in rational arithmetic. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero.",
   "basis": null
  },
  "coordinates_reconstructed": false,

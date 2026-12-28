@@ -259,7 +259,7 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Nathan Sudermann-Merx",
+   "name": "BIOSxDELIRIUM lab (with Claude Opus 5.6)",
    "date": "December 2026"
   },
   "proved": null,
@@ -268,8 +268,8 @@
  "proof": null,
  "coordinates_source": {
   "kind": "external",
-  "ref": "Numerical refinement of the square n=61 layout found by BIOSxDELIRIUM lab (with Claude Opus 5.6). Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/square/n61.json",
-  "note": "The layout was found by BIOSxDELIRIUM lab (with Claude Opus 5.6). This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero.",
+  "ref": "Automated search run, 24-25 December 2026: primal-dual interior-point local solver with basin hopping over order types, seeded from the coordinates of this site: n-2 to n+2 in the same shape, and the entries of the other shapes at n-1, n and n+1 carried over by affine maps",
+  "note": "Interior-point basin hopping over order types, started from this site's entries for neighbouring n and for the other shapes; 116 active triangles, least ratio 0.001629415709905587. The minimum over all triples was checked in exact rational arithmetic. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero.",
   "basis": null
  },
  "coordinates_reconstructed": false,

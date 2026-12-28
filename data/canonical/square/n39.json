@@ -171,8 +171,8 @@
  "status": "record",
  "credit": {
   "found": {
-   "name": "Nathan Sudermann-Merx",
-   "date": "December 2026"
+   "name": "Ethan Hendren",
+   "date": "November 2026"
   },
   "proved": null,
   "trivial": false
@@ -180,8 +180,8 @@
  "proof": null,
  "coordinates_source": {
   "kind": "external",
-  "ref": "Numerical refinement of the square n=39 layout found by Ethan Hendren. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/square/n39.json",
-  "note": "The layout was found by Ethan Hendren. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero.",
+  "ref": "Discovery lab computational search; certified as a strict local maximum in exact/interval arithmetic. Paper, data and certificates: https://github.com/NERD-NEH007/heilbronn-discovery-lab",
+  "note": "Found by computational search (growth ladders, symmetrization, SLP refinement); coordinates are the certified polished optimum truncated toward zero to 30 decimals. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero.",
   "basis": null
  },
  "coordinates_reconstructed": false,
