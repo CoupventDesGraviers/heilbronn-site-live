@@ -1,5 +1,5 @@
 {
- "ref": "Own search pipeline, run of 2026-12-28, with Claude Opus 5.6.",
- "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
- "note": "Obtained by local search starting from the convex n=44 configuration of Nathan Sudermann-Merx on this site. Coordinates given with 200 decimals; exact value checked in rational arithmetic."
+ "ref": "August Zonkjer, AI-assisted search campaign, December 2026",
+ "credit": "August Zonkjer, December 2026",
+ "note": "Found by an AI-assisted search directed by August Zonkjer; the code was written and run by Claude (Anthropic). It starts from the circle solution with the same number of points, re-optimised over convex regions by ruin-and-recreate search, LP polishing and Newton iteration."
 }

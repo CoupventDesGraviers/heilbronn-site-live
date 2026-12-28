@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate in the disk (boundary points parametrised by angle), soft-min basin hopping, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; SLP polish, then the tie system (all near-minimal triangles equal) solved by Newton iteration in 57-digit arithmetic; coordinates truncated toward zero (32 decimals) and checked exactly inside the disk."
+ "ref": "August Zonkjer, AI-assisted search campaign, December 2026",
+ "credit": "August Zonkjer, December 2026",
+ "note": "Found by an AI-assisted search directed by August Zonkjer; the code was written and run by Claude (Anthropic). The family starts from a 44-point arrangement with 11-fold rotational and no mirror symmetry; the symmetry was released and points were removed as needed, followed by ruin-and-recreate search, LP polishing and Newton iteration."
 }
