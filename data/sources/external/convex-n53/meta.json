@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate (scheme adapted from cnemri/heilbronn-alphaevolve; C1 and symmetric orbits), soft-min basin hopping, vertical seeding, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search. The coordinates are the originally published layout refined to its local maximum by Newton iteration in high-precision arithmetic, written with 200 decimals and truncated toward zero."
+ "ref": "Own search pipeline, run of 2026-12-28, with Claude Opus 5.6.",
+ "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
+ "note": "Obtained by local search starting from the circle n=54 configuration of Marc-Emmanuel Coupvent des Graviers on this site (itself derived from the n=54 configuration of Nathan Sudermann-Merx), with 1 point removed. Coordinates given with 200 decimals; exact value checked in rational arithmetic."
 }
