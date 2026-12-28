@@ -1,5 +1,5 @@
 {
- "ref": "Numerical refinement of the square n=41 layout found by Henri Roeck. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/square/n41.json",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "The layout was found by Henri Roeck. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero."
+ "ref": "Ryzen numerical search, seed 2430842876572062783, trial 3, grid-swap donor=90412548cc5c point=5 site=(0.0371428571429,0.980952380952) step=5 projection parent=c76535627de4 target=12,16,38",
+ "credit": "Henri Roeck, December 2026",
+ "note": "A grid search ranked sites for a replacement point by the area deficits of incident triangles. The search then refined the layout using successive linear programming. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero."
 }

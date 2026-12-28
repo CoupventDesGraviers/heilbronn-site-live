@@ -1,5 +1,5 @@
 {
- "ref": "Numerical refinement of the triangle n=87 layout found by Michel de Messieres (Primus from Transformer Lab). Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/triangle/n87.json",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "The layout was found by Michel de Messieres (Primus from Transformer Lab). This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero."
+ "ref": "Primus from Transformer Lab (https://lab.cloud), search of 2026-12-25.",
+ "credit": "Michel de Messieres (Primus from Transformer Lab), December 2026",
+ "note": "Found by cropping the triangle n=89 configuration of Nathan Sudermann-Merx on this site: a pair of points on one side was removed, the triangle was re-fitted affinely to the remaining 87 points, and the layout was re-optimised by sequential linear programming. Coordinates rounded to 32 digits; exact value checked in rational arithmetic. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero."
 }

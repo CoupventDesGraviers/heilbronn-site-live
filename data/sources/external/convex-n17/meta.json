@@ -1,5 +1,5 @@
 {
- "ref": "Numerical refinement of the convex n=17 layout found by Rhys Chappell. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/convex/n17.json",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "The layout was found by Rhys Chappell. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero."
+ "ref": "autoheilbronn v6 campaign; two independent exact rational verifiers",
+ "credit": "Rhys Chappell, September 2026",
+ "note": "Basin exploration with triangle-orientation changes and point reinsertion, followed by trust-region linear programming. Refined by Junsik Back, December 2026: exact tie-system refinement of this configuration (relative gain 9.797e-16); coordinates truncated toward zero to 32 decimals; heilbronn-pipeline Gauss-Newton tie solve. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero."
 }

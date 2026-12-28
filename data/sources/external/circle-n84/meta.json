@@ -1,5 +1,5 @@
 {
- "ref": "Numerical refinement of the circle n=84 layout found by BIOSxDELIRIUM lab (with Claude Opus 5.6). Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/circle/n84.json",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "The layout was found by BIOSxDELIRIUM lab (with Claude Opus 5.6). This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero."
+ "ref": "Automated search run, 23 December 2026: primal-dual interior-point local solver with basin hopping over order types, seeded from the coordinates of this site: n-2 to n+2 in the same shape, and the entries of the other shapes at n-1, n and n+1 carried over by affine maps",
+ "credit": "BIOSxDELIRIUM lab (with Claude Opus 5.6), December 2026",
+ "note": "Interior-point basin hopping over order types, started from this site's entries for neighbouring n and for the other shapes; 160 active triangles. The minimum over all triples was checked in exact rational arithmetic. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero."
 }

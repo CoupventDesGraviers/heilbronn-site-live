@@ -28,10 +28,13 @@ jobs:
         with:
           python-version: "3.12"
 
+      # Only the repository owner may move a credit without a real gain.
       - name: Verify submissions (exact arithmetic, stdlib only)
+        env:
+          CREDIT_FLAG: ${{ github.event.pull_request.user.login == github.repository_owner && '--allow-credit-change' || '' }}
         run: |
           python3 scripts/check_submission.py \
-            --base "origin/${{ github.base_ref }}" --out report.md \
+            --base "origin/${{ github.base_ref }}" --out report.md $CREDIT_FLAG \
             || echo "CHECK_FAILED=1" >> "$GITHUB_ENV"
           cat report.md >> "$GITHUB_STEP_SUMMARY"
           if grep -q "No submission directories changed" report.md; then

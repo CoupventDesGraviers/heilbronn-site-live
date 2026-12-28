@@ -1,5 +1,5 @@
 {
- "ref": "Numerical refinement of the square n=40 layout found by Ethan Hendren. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/square/n40.json",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "The layout was found by Ethan Hendren. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero."
+ "ref": "Discovery lab computational search (SLP refinement with shift-insert growth ladders and symmetrization), coordinates polished to 1e-31 and certified as an exact local maximum in rational arithmetic; report dated 2026-11-10",
+ "credit": "Ethan Hendren, November 2026",
+ "note": "Found by growing smaller configurations with a collective shift-insert move, then averaging a near-symmetric 40 onto the diagonal mirror and re-optimizing; the 36-point load-bearing core is symmetric under both diagonals and 4 points are free rattlers. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero."
 }

@@ -38,8 +38,10 @@ def test_json_output(tmp_path):
     import sys
     out = tmp_path / "res.json"
     d = check_submission.ROOT / "data/sources/external/square-n96"
-    subprocess.run([sys.executable, "scripts/check_submission.py", "--json",
-                    str(out), str(d)], cwd=check_submission.ROOT,
+    # The flag: canonical may still carry the old name right after a credit
+    # correction, and this test is only about the output.
+    subprocess.run([sys.executable, "scripts/check_submission.py",
+                    "--allow-credit-change", "--json", str(out), str(d)], cwd=check_submission.ROOT,
                    capture_output=True, check=True)
     [r] = json.loads(out.read_text())
     assert r["dir"] == "square-n96" and r["ok"] is True

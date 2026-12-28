@@ -1,5 +1,5 @@
 {
- "ref": "Numerical refinement of the square n=80 layout found by Henri Roeck. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/square/n80.json",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "The layout was found by Henri Roeck. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero."
+ "ref": "Ryzen numerical search, seed 11896426294269304122, trial 289055, grid-insert donor=d59f721b6acf point=80 site=(0.0533333333333,0.0190476190476) step=10 projection parent=12f2713db2e9 target=17,29,78",
+ "credit": "Henri Roeck, December 2026",
+ "note": "A grid search ranked sites for an additional point by the area deficits of incident triangles. The search then refined the layout using successive linear programming. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero."
 }

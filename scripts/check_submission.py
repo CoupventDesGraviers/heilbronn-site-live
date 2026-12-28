@@ -21,6 +21,10 @@ Value policy (this feeds auto-merge, so every anomaly must BLOCK, not warn):
   exact value (PR #9 replaced a better configuration with a worse one and
   auto-merge shipped it). Equal is fine (meta edits, added digits, exact
   forms); lower is refused and needs a maintainer-reviewed PR.
+- a REFINEMENT (relative gain below build.credit.MIN_FINDER_GAIN) must keep the
+  finder's credit. In December 2026 submissions that only added digits took
+  over the "Found by" line of 171 entries because any higher value moved it.
+  --allow-credit-change turns this off for a maintainer's credit corrections.
 
 Stdlib only, so CI needs no installs. All parsing is bounded (file sizes,
 digit counts, point counts) because this runs on untrusted pull requests.
@@ -37,6 +41,8 @@ from fractions import Fraction
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from build.config import N_MAX, ROOT, canonical_path  # noqa: E402
+from build.credit import (meta_credit_shown, parse_credit,  # noqa: E402
+                          refinement_problem)
 from build.derive import (congruence_classes, detect_symmetry,  # noqa: E402
                           minimal_triangles, symmetry_label)
 from build.sources import parse_minimal_polynomial  # noqa: E402
@@ -174,7 +180,30 @@ def canonical_value(variant, n):
     return Fraction(frac) if frac else None
 
 
-def check_dir(dirpath, base=None):
+def credit_holder(dirpath, variant, n, base):
+    """(exact value, {"name", "date"}) of whoever a refinement of this entry
+    must keep crediting, or None. That is the canonical entry, or this
+    directory's version at `base` when it is already better (merged, but
+    canonical not regenerated yet)."""
+    holders = []
+    path = canonical_path(variant, n)
+    if path.exists():
+        found = (json.loads(path.read_text()).get("credit") or {}).get("found")
+        value = canonical_value(variant, n)
+        if found and value is not None:
+            holders.append((value, found))
+    if base is not None:
+        value = base_value(dirpath, base)
+        try:
+            credit = json.loads(base_file(dirpath, base, "meta.json") or "{}").get("credit")
+        except json.JSONDecodeError:
+            credit = None
+        if credit and value is not None and meta_credit_shown(variant, n, value):
+            holders.append((value, parse_credit(credit)))
+    return max(holders, key=lambda h: h[0], default=None)  # canonical wins ties
+
+
+def check_dir(dirpath, base=None, allow_credit_change=False):
     """Returns a result dict for one submission directory."""
     res = {"dir": str(dirpath), "problems": [], "warnings": [], "ok": False}
     problems, warnings = res["problems"], res["warnings"]
@@ -199,7 +228,7 @@ def check_dir(dirpath, base=None):
         fail(problems, "`coordinates.txt` is missing")
         return res
     points = parse_coordinates(coord_path, problems)
-    check_meta(dirpath / "meta.json", problems, warnings)
+    meta = check_meta(dirpath / "meta.json", problems, warnings)
     for extra in sorted(p.name for p in dirpath.iterdir()
                         if p.name not in ("coordinates.txt", "meta.json",
                                           "exact.json")):
@@ -284,8 +313,26 @@ def check_dir(dirpath, base=None):
                  f"configuration is refused. Improvements only; worse-but-authentic "
                  f"coordinates need a maintainer-reviewed PR that keeps the better "
                  f"source in place")
+    if not allow_credit_change and meta is not None and meta_credit_shown(variant, n, value):
+        holder = credit_holder(dirpath, variant, n, base)
+        credit = meta.get("credit")
+        if holder and (credit is None or isinstance(credit, str)):
+            problem = refinement_problem(value, credit, *holder)
+            if problem:
+                fail(problems, problem)
     res["ok"] = not problems
     return res
+
+
+def base_file(dirpath, base, name):
+    """Text of this directory's `name` at the merge-base with `base`, or None."""
+    rel = pathlib.Path(dirpath).resolve().relative_to(ROOT).as_posix()
+    mb = subprocess.run(["git", "merge-base", base, "HEAD"],
+                        cwd=ROOT, capture_output=True, text=True)
+    ref = mb.stdout.strip() if mb.returncode == 0 and mb.stdout.strip() else base
+    proc = subprocess.run(["git", "show", f"{ref}:{rel}/{name}"],
+                          cwd=ROOT, capture_output=True, text=True)
+    return proc.stdout if proc.returncode == 0 else None
 
 
 def base_value(dirpath, base):
@@ -294,16 +341,11 @@ def base_value(dirpath, base):
     m = DIR_RE.match(dirpath.name)
     if not m:
         return None
-    rel = pathlib.Path(dirpath).resolve().relative_to(ROOT).as_posix()
-    mb = subprocess.run(["git", "merge-base", base, "HEAD"],
-                        cwd=ROOT, capture_output=True, text=True)
-    ref = mb.stdout.strip() if mb.returncode == 0 and mb.stdout.strip() else base
-    proc = subprocess.run(["git", "show", f"{ref}:{rel}/coordinates.txt"],
-                          cwd=ROOT, capture_output=True, text=True)
-    if proc.returncode != 0 or len(proc.stdout) > MAX_COORD_BYTES:
+    text = base_file(dirpath, base, "coordinates.txt")
+    if text is None or len(text) > MAX_COORD_BYTES:
         return None
     probs = []
-    pts = parse_coordinates_text(proc.stdout, probs)
+    pts = parse_coordinates_text(text, probs)
     if probs or not pts:
         return None
     res = verify(m.group(1), pts)
@@ -378,18 +420,23 @@ def render(results, out_of_scope):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("dirs", nargs="*", help="submission directories to check")
-    ap.add_argument("--base", help="git ref: check dirs changed since this ref")
+    ap.add_argument("--base", help="git ref to compare with; without "
+                    "dirs, check the directories changed since it")
+    ap.add_argument("--allow-credit-change", action="store_true",
+                    help="maintainers only: let a refinement or a metadata edit "
+                    "change who is credited")
     ap.add_argument("--out", help="also write the Markdown report to this file")
     ap.add_argument("--json", help="also write machine-readable results here "
                     "(read by the auto-merge workflow)")
     args = ap.parse_args()
 
     out_of_scope = []
-    if args.base:
+    if args.base and not args.dirs:
         dirs, out_of_scope = changed_submission_dirs(args.base)
     else:
         dirs = [pathlib.Path(d).resolve() for d in args.dirs]
-    results = [check_dir(d, base=args.base) for d in dirs]
+    results = [check_dir(d, base=args.base,
+                         allow_credit_change=args.allow_credit_change) for d in dirs]
 
     report = render(results, out_of_scope)
     print(report)

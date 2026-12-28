@@ -22,50 +22,20 @@ import contextlib
 import functools
 import io
 import json
-import re
 import sys
 from fractions import Fraction
 
 from .cache import cached_map
 from .config import CURATED, ROOT, VARIANTS, canonical_path, load_curated, ns
+from .credit import parse_credit, record_relation
 from .derive import detect_symmetry, symmetry_label
 from .exact import coeffs_to_poly, finalize_exact
 from .sources import (gather_candidates, input_files, orient_triangle_mirror,
                       sticky_candidate)
-from .verify_exact import PI, verify
+from .verify_exact import verify
 
 FRAMES = {"square": "unit-square", "triangle": "right", "convex": "free",
           "circle": "unit-disk"}
-
-# A submitter credit is "Name" or "Name, [Month] YYYY".
-_MONTHS = ("January|February|March|April|May|June|July|August|September|"
-           "October|November|December")
-_CREDIT_RE = re.compile(r"^(.+?),\s*((?:%s)\s+\d{4}|\d{4})$" % _MONTHS)
-
-
-def normalized(variant, frac):
-    """The normalized value as an exact rational where it is one; for the
-    circle, the raw disk area / pi with pi to 100 digits (only ever compared
-    against the ledger's few-digit decimals, so that is exact enough)."""
-    return frac / PI if variant == "circle" else frac
-
-
-def record_window(entry):
-    """Return (low, high) exact bounds implied by the ledger's recorded value,
-    or None if it has none. Truncated entries ("+", lower_bound) usually mean
-    value in [d, d+ulp) but were sometimes roundings (square n=7: proven
-    optimum .0838590… recorded as .08386+), so accept the union of both:
-    [d - ulp/2, d + ulp). Values below that are genuinely BELOW the record,
-    at or above the top genuinely IMPROVE on it."""
-    d = entry["decimal"]
-    if d is None:
-        return None
-    frac = Fraction(d)
-    decimals = len(d.split(".")[1]) if "." in d else 0
-    ulp = Fraction(1, 10 ** decimals) if decimals else Fraction(1)
-    if entry["lower_bound"]:
-        return (frac - ulp / 2, frac + ulp)
-    return (frac - ulp / 2, frac + ulp / 2)
 
 
 @functools.cache
@@ -136,19 +106,7 @@ def best_candidate(variant, n, prev):
 
 def _relation(variant, entry, res):
     """How the exact value relates to the ledger's recorded one."""
-    if res is None:
-        return "GAP"
-    if entry is None:
-        return "NEW"
-    window = record_window(entry)
-    if window is None:
-        return "OK"
-    value = normalized(variant, res["_value"])
-    if value < window[0]:
-        return "BELOW"
-    if value >= window[1]:
-        return "IMPROVES"
-    return "OK"
+    return "GAP" if res is None else record_relation(variant, entry, res["_value"])
 
 
 def ingest_entry(variant, n):
@@ -291,10 +249,7 @@ def canonical_doc(variant, n, entry, cand, res, page_relation, override, changel
     # data/curated/records.json or overrides.json.
     if (cand and cand.get("kind") == "external" and cand.get("credit")
             and page_relation in ("IMPROVES", "NEW")):
-        credit = cand["credit"].strip()
-        m = _CREDIT_RE.match(credit)
-        doc["credit"]["found"] = ({"name": m.group(1), "date": m.group(2)} if m
-                                  else {"name": credit, "date": None})
+        doc["credit"]["found"] = parse_credit(cand["credit"])
 
     if cand and cand.get("delta_exact") and not doc["value"]["exact_text"]:
         doc["value"]["exact_text"] = cand["delta_exact"]

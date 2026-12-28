@@ -1,5 +1,5 @@
 {
- "ref": "Numerical refinement of the circle n=20 layout found by Ethan Hendren. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/circle/n20.json",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "The layout was found by Ethan Hendren. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero."
+ "ref": "Ethan Hendren, numerical search, December 2026",
+ "credit": "Ethan Hendren, December 2026",
+ "note": "Found by numerical search; coordinates are the polished double-precision optimum, scaled into the unit disk, truncated toward zero (20 decimals) and checked exactly inside the disk. Refined by Junsik Back, December 2026: one-point relocation search (multi-face random probing) followed by circle trust-region SLP polish; relative gain 4.734e-14; coordinates truncated toward zero to 30 decimals. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero."
 }

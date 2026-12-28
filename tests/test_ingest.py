@@ -4,7 +4,7 @@ import json
 import pathlib
 from fractions import Fraction
 
-from build.ingest import record_window
+from build.credit import record_window
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 

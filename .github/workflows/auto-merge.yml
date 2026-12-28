@@ -5,7 +5,8 @@
 #
 # - authors listed in .github/trusted-submitters.txt (read from main, never
 #   from the PR) are merged on that basis alone — they may also edit meta.json,
-#   add lower-valued provenance directories, and add exact.json;
+#   add lower-valued provenance directories, and add exact.json. Main's
+#   checker must still accept every directory, credits included;
 # - anyone else is merged only if every changed directory touches nothing but
 #   coordinates.txt / meta.json and STRICTLY improves the current canonical
 #   value. This job re-checks that itself, with main's checker on the PR's
@@ -95,14 +96,24 @@ jobs:
               if printf '%s\n' "${paths[@]}" | cut -d/ -f1-4 | sort | uniq -c | awk '$1 != 2 {x=1} END {exit !x}'; then
                 echo "PR #$pr: each directory needs both coordinates.txt and meta.json — maintainer review"; continue
               fi
+              need='x["ok"] and x["cmp"] in ("improves","new")'
+            else
+              need='x["ok"]'
+            fi
+
+            # Everyone but the owner: main's checker on the PR's data. --base
+            # HEAD compares with main's sources as well as its canonical rows,
+            # which lag a merge by a few minutes. This is also what keeps a
+            # refinement from taking the finder's credit.
+            if [ "$author" != "${REPO%%/*}" ]; then
               rm -f res.json
               git fetch -q --depth=1 origin "pull/$pr/head"
               git checkout -q FETCH_HEAD -- "${paths[@]}"
               mapfile -t dirs < <(printf '%s\n' "${paths[@]}" | cut -d/ -f1-4 | sort -u)
-              python3 scripts/check_submission.py --json res.json "${dirs[@]}" > /dev/null || true
+              python3 scripts/check_submission.py --base HEAD --json res.json "${dirs[@]}" > /dev/null || true
               git reset -q --hard HEAD; git clean -qfd data/sources/external
-              if ! python3 -c 'import json,sys; r=json.load(open("res.json")); sys.exit(0 if r and all(x["ok"] and x["cmp"] in ("improves","new") for x in r) else 1)'; then
-                echo "PR #$pr: @$author is not a trusted submitter and not every directory is a valid strict improvement — maintainer review"
+              if ! python3 -c 'import json,sys; r=json.load(open("res.json")); sys.exit(0 if r and all('"$need"' for x in r) else 1)'; then
+                echo "PR #$pr: main's checker refuses a directory (invalid, not an improvement, or a refinement that changes the credit) — maintainer review"
                 cat res.json; continue
               fi
             fi

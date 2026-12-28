@@ -80,9 +80,15 @@ warns when this is likely.
 `ref` is required (up to 300 characters). `credit` (up to 300) and `note`
 (up to 2000) are optional but help readers.
 
-- Write `credit` as `"Human Name, Month YYYY"`. If the submission beats
-  the current record, this string becomes the **Found by** line on the
-  entry, so give a person's name rather than a bot or account name.
+- Write `credit` as `"Human Name, Month YYYY"`. If the submission is a new
+  record, this string becomes the **Found by** line on the entry, so give a
+  person's name rather than a bot or account name.
+- Refining someone else's configuration does not move the credit. If your
+  value is less than 1e-6 (relative) above the current entry, keep the
+  existing `credit`, `ref` and `note`, and add a sentence to the `note`:
+  "Coordinates refined by Your Name, Month YYYY." The check fails otherwise.
+  If yours is a different arrangement that happens to score almost the same,
+  say so in the PR and a maintainer will decide.
 - `note` appears verbatim in the provenance section of the configuration
   page. One or two sentences on the method is usually right.
 
@@ -130,6 +136,7 @@ The value rules:
 - A change to an existing directory must not lower that directory's value.
   An equal value is fine (editing `meta.json`, adding digits, adding
   `exact.json`). A lower one is refused and needs a reviewed PR.
+- A relative gain below 1e-6 must keep the credit of the current entry.
 
 A PR merges automatically, with no human in the loop, when the checks pass
 and every directory it changes beats the current entry, changing both
@@ -154,7 +161,9 @@ rerun the check if you think yours still wins.
    truncated toward zero. Check feasibility in exact arithmetic before
    opening the PR.
 3. `meta.json`: `ref` is required. `credit` is `"Human Name, Month YYYY"`.
-   `note` is one informative sentence.
+   `note` is one informative sentence. For a refinement (relative gain below
+   1e-6), keep the existing `credit`, `ref` and `note` and add
+   "Coordinates refined by Name, Month YYYY." to the `note`.
 4. Include `exact.json` only if you have checked the polynomial yourself.
 5. Run the check CI will run:
    `python3 scripts/check_submission.py data/sources/external/<dir>`.

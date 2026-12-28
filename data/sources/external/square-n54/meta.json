@@ -1,5 +1,5 @@
 {
- "ref": "Numerical refinement of the square n=54 layout found by Henri Roeck. Original: https://github.com/tejstead/heilbronn-site/blob/32825c0acea9/data/canonical/square/n54.json",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "The layout was found by Henri Roeck. This entry is a numerical refinement of it: solved to its local maximum in high-precision arithmetic, written with 200 decimals and truncated toward zero."
+ "ref": "Ryzen numerical search, seed 17512047951755120941, trial 1026659, segment-exchange from elite",
+ "credit": "Henri Roeck, December 2026",
+ "note": "Found by successive linear programming with point-set search moves in the unit square. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero."
 }
